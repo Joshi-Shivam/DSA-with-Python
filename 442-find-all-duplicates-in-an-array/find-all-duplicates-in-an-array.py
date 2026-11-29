@@ -7,7 +7,6 @@ class Solution:
                 hash[i]+=1
             else:
                 hash[i]=1
-        print(hash)
         for i in hash:
             if hash[i]==2:
                 arr.append(i)
