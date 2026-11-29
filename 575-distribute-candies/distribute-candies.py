@@ -3,7 +3,7 @@ class Solution:
         hash={}
         for i in candyType:
             hash[i]=1
-        max=len(candyType)/2
+        max=len(candyType)//2
         if len(hash)==1:
             return 1
         else:
