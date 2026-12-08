@@ -17,10 +17,9 @@ class Solution:
                 else:
                     arr.append([temp[0],temp[-1]])
                     temp=[]
-        if len(temp)>=2:
+        if temp:
             arr.append([temp[0],temp[-1]])
-        elif len(temp)==1:
-            arr.append([temp[0],temp[-1]])
+        
         return arr   
 
         
