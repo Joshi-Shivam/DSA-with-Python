@@ -17,12 +17,10 @@ class Solution:
                 temp2=temp2//10
             key.append(temp1)
             value.append(big-small)
-        print(key,value)
         max=0
         for i in value:
             if i>max:
                 max=i
-        print("Max is ",max)
         res=0
         for i in range(len(value)):
             if value[i]==max:
