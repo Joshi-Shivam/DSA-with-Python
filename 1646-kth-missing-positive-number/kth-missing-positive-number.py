@@ -4,9 +4,7 @@ class Solution:
         count=0
         i=1
         while True:
-            print(f"Current i ",i)
-            if count==k:
- 
+            if count==k: 
                 break
             else:
                 if i not in hash:
