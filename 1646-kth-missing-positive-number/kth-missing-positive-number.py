@@ -5,11 +5,11 @@ class Solution:
         i=1
         while True:
             if count==k: 
-                break
+                return i-1
             else:
                 if i not in hash:
                     count+=1
             i+=1
-        return i-1
+        
 
         
