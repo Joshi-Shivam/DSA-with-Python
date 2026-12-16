@@ -22,7 +22,6 @@ class Solution:
                 pass
             else:
                 main[i]=0
-        print(main)
         i=0
         word=""
         res=[]
@@ -34,7 +33,6 @@ class Solution:
             else:
                 word+=s[i]
             i+=1
-        print(res)
         if len(temp)>=1:
             res.append(temp)
         ans=""
