@@ -5,7 +5,6 @@ class Solution:
         while len(res)!=len(s):
             if count>=len(words):
                 break
-            print(f"Current res ",res)
             res+=words[count]
             count+=1
         if res==s:
