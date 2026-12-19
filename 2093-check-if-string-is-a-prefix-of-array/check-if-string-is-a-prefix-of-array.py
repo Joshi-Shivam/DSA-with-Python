@@ -8,7 +8,6 @@ class Solution:
             print(f"Current res ",res)
             res+=words[count]
             count+=1
-        print(res)
         if res==s:
             return True
         else:
