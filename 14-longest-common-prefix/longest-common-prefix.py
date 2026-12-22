@@ -9,7 +9,6 @@ class Solution:
                     hash[res]+=1
                 else:
                     hash[res]=1
-        print(hash)
         res=""
         for i in hash:
             if hash[i]==len(strs):
