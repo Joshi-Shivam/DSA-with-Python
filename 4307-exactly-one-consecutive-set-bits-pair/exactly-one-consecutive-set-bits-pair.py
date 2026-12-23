@@ -12,7 +12,6 @@ class Solution:
                 count+=1
             i+=1
             j+=1
-        print(count)
         if count==1:
             return True
         else:
