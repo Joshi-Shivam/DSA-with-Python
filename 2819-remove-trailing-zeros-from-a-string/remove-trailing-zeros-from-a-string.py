@@ -6,8 +6,6 @@ class Solution:
             if num[i]!="0":
                 final=i
                 break
-        print(final)
         for i in range(final+1):            
             new+=num[i]
-        print(new)
         return new
