@@ -16,8 +16,16 @@ class Solution:
         temp=[]
         for i in hash:
             temp.append([i,hash[i]])
-        temp.sort()
-        return temp
+        idx=0
+        for i in range(len(temp)):
+            small=i
+            for j in range(i,len(temp)):
+                if (temp[small][0])>(temp[j][0]):
+                    print(f"i is {temp[i]} {temp[i][0]} j is {temp[j]} {temp[j][0]}")
+                    small=j
+            temp[i],temp[small]=temp[small],temp[i]
+        return temp       
+            
 
 
                 
