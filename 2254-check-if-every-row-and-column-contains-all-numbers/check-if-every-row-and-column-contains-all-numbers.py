@@ -19,7 +19,6 @@ class Solution:
         while count<=(len(matrix)*len(matrix))-1:
             if count==(len(matrix)*len(matrix))-1:
                 break
-            print(f" row is {row} col is {col} {matrix[row][col]}\n count is {count}")
             if matrix[row][col] not in hash:
                 hash[matrix[row][col]]=0
                 row+=1
@@ -32,7 +31,6 @@ class Solution:
                 col+=1
                 count+=1
                 hash={}
-                print(f" row is {row} col is {col} {matrix[row][col]}")
                 if matrix[row][col] not in hash:
                     hash[matrix[row][col]]=0
                     row+=1
