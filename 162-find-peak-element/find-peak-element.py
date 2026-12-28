@@ -1,9 +1,10 @@
 class Solution:
     def findPeakElement(self, nums: list[int]) -> int:
-        hash={}
+        max=nums[0]
+        idx=0
         for i in range(len(nums)):
-            hash[nums[i]]=i
-        nums.sort()
-        max=nums[-1]
-        return hash[max]
+            if nums[i]>max:
+                max=nums[i]
+                idx=i
+        return idx
         
