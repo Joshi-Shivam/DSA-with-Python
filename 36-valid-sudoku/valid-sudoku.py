@@ -1,6 +1,5 @@
 class Solution:
     def isValidSudoku(self, board: list[list[str]]) -> bool:
-        flag=True
         for i in board:
             hash={}
             for j in i:
@@ -9,7 +8,6 @@ class Solution:
                 else:
                     if j not in hash:
                         hash[j]=0
-                        flag=True
                     elif j in hash:
                         return False
         count=0
@@ -77,7 +75,6 @@ class Solution:
             for j in i:
                 if j not in hash:
                     hash[j]=0
-                    flag=True
                 elif j in hash:
                     return False
         return True
