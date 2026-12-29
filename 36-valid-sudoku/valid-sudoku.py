@@ -11,7 +11,6 @@ class Solution:
                         hash[j]=0
                         flag=True
                     elif j in hash:
-                        flag=False
                         return False
         count=0
         row=0
@@ -22,7 +21,6 @@ class Solution:
                 if board[row][col] not in hash:
                     hash[board[row][col]]=0
                 elif board[row][col] in hash:
-                    flag=False
                     return False
             row+=1
             count+=1
@@ -31,7 +29,6 @@ class Solution:
                     if board[row][col] not in hash:
                         hash[board[row][col]]=0
                     elif board[row][col] in hash:
-                        flag=False
                         return False
                 hash={}
                 row=0
@@ -82,7 +79,6 @@ class Solution:
                     hash[j]=0
                     flag=True
                 elif j in hash:
-                    flag=False
                     return False
         return True
                 
