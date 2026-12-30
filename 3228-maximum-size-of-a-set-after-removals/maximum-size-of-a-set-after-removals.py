@@ -21,7 +21,6 @@ class Solution:
             if count==(len(nums1)//2):
                 break
             if i not in res:
-                print
                 res[i]=1
                 count+=1
         count=0
