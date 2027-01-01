@@ -7,7 +7,6 @@ class Solution:
                 hash[edges[i]]+=i
             else:
                 hash[edges[i]]=i
-        print(hash)
         temp=0
         for i in hash:
             if hash[i]>temp:
