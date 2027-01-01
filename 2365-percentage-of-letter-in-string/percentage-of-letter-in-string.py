@@ -7,7 +7,6 @@ class Solution:
             else:
                 hash[i]=1
         try:
-            # print(hash[letter]/len(s)*100)
             return int((hash[letter]/len(s))*100)
         except KeyError:
             return 0
